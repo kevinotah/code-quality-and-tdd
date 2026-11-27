@@ -1,0 +1,11 @@
+import { ERROR_MESSAGES } from "./error.msg.js";
+
+export function sayHello(name) {
+    if (typeof name !== "string") {
+        throw new Error(ERROR_MESSAGES.stringErr)
+    }
+
+    return `Hello ${name.toUpperCase()}`
+}
+
+// console.log(sayHello(12))
