@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { sayHello } from "../src";
-import { ERROR_MESSAGES } from "../src/error.msg";
+import { ERROR_MESSAGES } from "../src/assets/error.msg";
 
 describe("Tests for sayHello function for different values", () => {
     it("should return 'hello BOB' when called with bob as an argument", () => {

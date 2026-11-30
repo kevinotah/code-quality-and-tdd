@@ -1,4 +1,4 @@
-import { ERROR_MESSAGES } from "./error.msg.js";
+import { ERROR_MESSAGES } from "./assets/error.msg.js";
 
 export function sayHello(name: string): string {
     if (typeof name !== "string") {
