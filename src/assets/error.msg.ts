@@ -1,4 +1,5 @@
 export const ERROR_MESSAGES = {
-    stringErr : "name needs to be a string",
-    connectionErr : "connection not good",
+    stringError : "name needs to be a string",
+    connectionError : "connection not good",
+    emailError : "invalid email provided"
 }
