@@ -13,6 +13,20 @@ const posts: Post[] = [];
 const authors: string[] = [];
 
 export function createPost(input: any): Post {
+  if (input !== null && typeof input === "object") {
+    const post: Post = {
+      id: posts.length + 1,
+      title: input.title,
+      body: input.body,
+      authorId: input.authorId,
+      tags: [...(input.tags ?? [])],
+      createdAt: new Date().toISOString()
+    };
+
+    posts.push(post);
+    return post;
+  }
+
   const post: Post = {
     id: posts.length + 1,
     title: "Hello world",
@@ -48,4 +62,12 @@ export function getCountbyAuthor(input: any): number {
 
 export function BookbyAuthor(input: any): Post {
   return {} as Post;
+}
+
+export function getPostsByAuthor(posts: Post[], authorId: number): Post[] {
+  return posts.filter(post => post.authorId === authorId);
+}
+
+export function countPostsByAuthor(posts: Post[], authorId: number): number {
+  return posts.filter(post => post.authorId === authorId).length;
 }
